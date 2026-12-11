@@ -5,7 +5,7 @@ A real-time computer vision app in Python that uses your webcam to detect faces 
 - **Faces** are detected with OpenCV's Haar cascade classifier and marked with a red box labelled "Target".
 - **Hands** are tracked with Google's MediaPipe, which draws 21 landmarks (joints and fingertips) on up to two hands at once.
 
-<!-- Add a screenshot or GIF here, e.g.: ![Demo](demo.gif) -->
+![Face and hand tracker demo](demo/demo.gif)
 
 ## Features
 
